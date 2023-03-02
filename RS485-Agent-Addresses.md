@@ -70,28 +70,28 @@ Thanks to @pineapple42 and @rand12345
 | 42100                     | Three-levelProtection           | Encoded?            |
 | 42100                     | TenMinutesOvervoltageProtection | Encoded?            |
 | 42101                     | VoltageHighLimit1               |                     |
-| ???                       | VoltageHighLimit1ProtectTime    | No match - encoded? |
+| 42102                       | VoltageHighLimit1ProtectTime    | No match - encoded? |
 | 42103                     | VoltageHighLimit2               |                     |
-| ???                       | VoltageHighLimit2ProtectTime    | No match - encoded? |
+| 42104                       | VoltageHighLimit2ProtectTime    | No match - encoded? |
 | 42105                     | VoltageHighLimit3               |                     |
-| ???                       | VoltageHighLimit3ProtectTime    | No match - encoded? |
+| 42106                       | VoltageHighLimit3ProtectTime    | No match - encoded? |
 | 42107                     | VoltageLowLimit1                |                     |
-| ???                       | VoltageLowLimit1ProtectTime     | No match - encoded? |
+| 42108                       | VoltageLowLimit1ProtectTime     | No match - encoded? |
 | 42109                     | VoltageLowLimit2                |                     |
-| ???                       | VoltageLowLimit2ProtectTime     | No match - encoded? |
+| 42110                       | VoltageLowLimit2ProtectTime     | No match - encoded? |
 | 42111                     | 10minVoltageHighLimit           |                     |
 | **Safety Frequency**         |
 | 42200                     | PrimaryProtection               | Encoded?            |
 | 42200                     | SecondaryProtection             | Encoded?            |
 | 42200                     | Rocof                           | Encoded?            |
 | 42201                     | FrequencyHighLimit1             |                     |
-| ???                       | FrequencyHighLimit1ProtectTime  | No match - encoded? |
+| 42202                       | FrequencyHighLimit1ProtectTime  | No match - encoded? |
 | 42203                     | FrequencyHighLimit2             |                     |
-| ???                       | FrequencyHighLimit2ProtectTime  | No match - encoded? |
+| 42204                       | FrequencyHighLimit2ProtectTime  | No match - encoded? |
 | 42205                     | FrequencyLowLimit1              |                     |
-| ???                       | FrequencyLowLimit1ProtectTime   | No match - encoded? |
+| 42206                       | FrequencyLowLimit1ProtectTime   | No match - encoded? |
 | 42207                     | FrequencyLowLimit2              |                     |
-| ???                       | FrequencyLowLimit2ProtectTime   | No match - encoded? |
+| 42208                       | FrequencyLowLimit2ProtectTime   | No match - encoded? |
 | 42209                     | Rocof                           |                     |
 | **Safety P(f)**               |
 | 42300                     | P(f) flag                       |                     |

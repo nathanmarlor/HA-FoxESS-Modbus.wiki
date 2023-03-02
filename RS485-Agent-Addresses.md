@@ -1,4 +1,7 @@
 **Agent Settings (RS485)**
+
+Thanks to @pineapple42 and @rand12345
+
 | **Address**               | **Description**                 | **Notes**           |
 | ------------------------- | ------------------------------- | ------------------- |
 | **System Time**               |

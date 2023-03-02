@@ -21,7 +21,7 @@ Thanks to @pineapple42 and @rand12345
 | 40012                     | ModbusAddress                   |                     |
 | 40013                     | Password                        |                     |
 | 40014                     | ???                             | No match?!          |
-| 40001                     | BMSSet                          |                     |
+| 40015                     | BMSSet                          |                     |
 | **Work Mode Parameters**      |
 | 41000                     | WorkMode                        |                     |
 | **Charging Time**             |

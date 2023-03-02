@@ -26,15 +26,11 @@ Thanks to @pineapple42 and @rand12345
 | 41000                     | WorkMode                        |                     |
 | **Charging Time**             |
 | 41001                     | P1GridChargeFlag                |                     |
-| 41002                     | ChargeStartTime1Hour            |                     |
-| 41003                     | ChargeStartTime1Minute          |                     |
-| 41004                     | ChargeEndTime1Hour              |                     |
-| 41005                     | ChargeEndTime1Minute            |                     |
-| 41006                     | P2GridChargeFlag                |                     |
-| 41007                     | ChargeStartTime2Hour            |                     |
-| 41008                     | ChargeStartTime2Minute          |                     |
-| 41009                     | ChargeEndTime2Hour              |                     |
-| 41010                     | ChargeEndTime2Minute            |                     |
+| 41002                     | ChargeStartTime1            |                     |
+| 41003                     | ChargeEndTime1              |                     |
+| 41004                     | P2GridChargeFlag                |                     |
+| 41005                     | ChargeStartTime2            |                     |
+| 41006                     | ChargeEndTime2              |                     |
 | **Battery Capacity Control**  |
 | 41007                     | MaximumSetChargeCurrent         |                     |
 | 41008                     | MaximumSetDischargeCurrent      |                     |
